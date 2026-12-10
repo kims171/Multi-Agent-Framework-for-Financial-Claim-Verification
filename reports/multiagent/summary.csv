@@ -1,0 +1,11 @@
+ticker,claims,draft0_flagged,final_verified,final_contradicted,final_unverifiable,revisions,seconds
+AAPL,8,3,7,0,1,2,14.4
+MSFT,8,3,7,0,1,2,0.3
+NVDA,9,4,8,0,1,2,0.3
+AMZN,9,4,8,0,1,2,0.3
+GOOGL,8,3,7,0,1,2,0.3
+JPM,8,3,7,0,1,2,0.4
+JNJ,8,3,7,0,1,2,0.6
+WMT,9,4,8,0,1,2,0.4
+CVX,8,3,7,0,1,2,0.3
+PG,7,2,6,0,1,2,0.3

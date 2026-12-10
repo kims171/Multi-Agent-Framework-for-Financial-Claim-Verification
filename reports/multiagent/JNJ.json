@@ -1,0 +1,79 @@
+{
+  "ticker": "JNJ",
+  "llm_backend": "fake",
+  "draft": "# JNJ Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-09-27 was $25.4 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2025-12-28 was $94.2 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-09-27 was $0.2 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2025-12-28 was $26.8 billion. [fact:net_income:FY]\n- Revenue grew 6% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 0% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 6% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- JNJ holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-09-27 was $25.4 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2026-06-29..2026-09-27 (0000200406-26-000197)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2025-12-28 was $94.2 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2024-12-30..2025-12-28 (0000200406-26-000016)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-09-27 was $0.2 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-06-29..2026-09-27 (0000200406-26-000197)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2025-12-28 was $26.8 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2024-12-30..2025-12-28 (0000200406-26-000016)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 6% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 5.86%: 25,399,000,000 (end 2026-09-27) vs 23,993,000,000 (end 2025-09-28)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 0% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth 0.35%: 25,399,000,000 (end 2026-09-27) vs 25,310,000,000 (end 2026-06-28)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 6% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 6.05%: 94,193,000,000 (end 2025-12-28) vs 88,821,000,000 (end 2024-12-29)"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- JNJ holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 8,
+      "verified": 5,
+      "contradicted": 2,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

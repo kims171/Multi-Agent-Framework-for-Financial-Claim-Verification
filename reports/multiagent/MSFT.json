@@ -1,0 +1,79 @@
+{
+  "ticker": "MSFT",
+  "llm_backend": "fake",
+  "draft": "# MSFT Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-09-30 was $92.3 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2026-06-30 was $331.8 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-09-30 was $36.6 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2026-06-30 was $133.7 billion. [fact:net_income:FY]\n- Revenue grew 19% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 18% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- Management commentary: \"Industry solutions cloud revenue increased 10% with growth in Dynamics 365 and LinkedIn Talent Solutions.\" [quote]\n- MSFT holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-09-30 was $92.3 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2026-07-01..2026-09-30 (0001193125-26-436133)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2026-06-30 was $331.8 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2025-07-01..2026-06-30 (0001193125-26-323660)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-09-30 was $36.6 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-07-01..2026-09-30 (0001193125-26-436133)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2026-06-30 was $133.7 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-07-01..2026-06-30 (0001193125-26-323660)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 19% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 18.80%: 92,279,000,000 (end 2026-09-30) vs 77,673,000,000 (end 2025-09-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 18% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 17.79%: 331,839,000,000 (end 2026-06-30) vs 281,724,000,000 (end 2025-06-30)"
+    },
+    {
+      "type": "quote",
+      "claim": "- Management commentary: \"Industry solutions cloud revenue increased 10% with growth in Dynamics 365 and LinkedIn Talent Solutions.\" [quote]",
+      "verdict": "verified",
+      "detail": "exact match in MSFT_10-Q_2026-10-28_0001193125-26-436133.txt"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- MSFT holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 8,
+      "verified": 5,
+      "contradicted": 2,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

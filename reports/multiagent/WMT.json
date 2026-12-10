@@ -1,0 +1,85 @@
+{
+  "ticker": "WMT",
+  "llm_backend": "fake",
+  "draft": "# WMT Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-10-31 was $186.8 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2026-01-31 was $706.4 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-10-31 was $4.9 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2026-01-31 was $21.9 billion. [fact:net_income:FY]\n- Revenue grew 5% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 0% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 5% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- Management commentary: \"Our total revenues increased $9.3 billion or 5.2% and $32.0 billion or 6.1% for the three and nine months ended October 31, 2026, respectively, when compared to the same periods in the previous fiscal year.\" [quote]\n- WMT holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-10-31 was $186.8 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01..2026-10-31 (0000104169-26-000174)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2026-01-31 was $706.4 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2025-02-01..2026-01-31 (0000104169-26-000055)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-10-31 was $4.9 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-08-01..2026-10-31 (0000104169-26-000174)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2026-01-31 was $21.9 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-02-01..2026-01-31 (0000104169-26-000055)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 5% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 5.06%: 186,757,000,000 (end 2026-10-31) vs 177,769,000,000 (end 2025-10-31)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 0% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth 0.35%: 186,757,000,000 (end 2026-10-31) vs 186,100,000,000 (end 2026-07-31)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 5% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 4.73%: 706,413,000,000 (end 2026-01-31) vs 674,538,000,000 (end 2025-01-31)"
+    },
+    {
+      "type": "quote",
+      "claim": "- Management commentary: \"Our total revenues increased $9.3 billion or 5.2% and $32.0 billion or 6.1% for the three and nine months ended October 31, 2026, respectively, when compared to the same periods in the previous fiscal year.\" [quote]",
+      "verdict": "verified",
+      "detail": "exact match in WMT_10-Q_2026-11-30_0000104169-26-000174.txt"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- WMT holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 9,
+      "verified": 5,
+      "contradicted": 3,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 9,
+      "verified": 8,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 9,
+      "verified": 8,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

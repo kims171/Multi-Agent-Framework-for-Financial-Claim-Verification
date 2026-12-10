@@ -1,0 +1,79 @@
+{
+  "ticker": "GOOGL",
+  "llm_backend": "fake",
+  "draft": "# GOOGL Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-09-30 was $127.6 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2025-12-31 was $402.8 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-09-30 was $26.5 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2025-12-31 was $132.2 billion. [fact:net_income:FY]\n- Revenue grew 25% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 6% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 15% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- GOOGL holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-09-30 was $127.6 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2026-07-01..2026-09-30 (0001652044-26-000084)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2025-12-31 was $402.8 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2025-01-01..2025-12-31 (0001652044-26-000018)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-09-30 was $26.5 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-07-01..2026-09-30 (0001652044-26-000084)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2025-12-31 was $132.2 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-01-01..2025-12-31 (0001652044-26-000018)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 25% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 24.65%: 127,577,000,000 (end 2026-09-30) vs 102,346,000,000 (end 2025-09-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 6% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth 6.50%: 127,577,000,000 (end 2026-09-30) vs 119,796,000,000 (end 2026-06-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 15% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 15.09%: 402,836,000,000 (end 2025-12-31) vs 350,018,000,000 (end 2024-12-31)"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- GOOGL holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 8,
+      "verified": 5,
+      "contradicted": 2,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

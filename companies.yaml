@@ -1,0 +1,12 @@
+# Fixed evaluation universe: sector-diverse, large-cap, complete filings and transcripts.
+companies:
+  - {ticker: AAPL,  name: Apple Inc.,               cik: "0000320193", sector: Technology}
+  - {ticker: MSFT,  name: Microsoft Corporation,    cik: "0000789019", sector: Technology}
+  - {ticker: NVDA,  name: NVIDIA Corporation,       cik: "0001045810", sector: Semiconductors}
+  - {ticker: AMZN,  name: Amazon.com, Inc.,         cik: "0001018724", sector: Consumer Discretionary}
+  - {ticker: GOOGL, name: Alphabet Inc.,            cik: "0001652044", sector: Communication Services}
+  - {ticker: JPM,   name: JPMorgan Chase & Co.,     cik: "0000019617", sector: Financials}
+  - {ticker: JNJ,   name: Johnson & Johnson,        cik: "0000200406", sector: Health Care}
+  - {ticker: WMT,   name: Walmart Inc.,             cik: "0000104169", sector: Consumer Staples}
+  - {ticker: CVX,   name: Chevron Corporation,      cik: "0000093410", sector: Energy}
+  - {ticker: PG,    name: Procter & Gamble Company, cik: "0000080424", sector: Consumer Staples}

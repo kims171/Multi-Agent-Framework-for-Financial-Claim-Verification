@@ -1,0 +1,73 @@
+{
+  "ticker": "PG",
+  "llm_backend": "fake",
+  "draft": "# PG Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-09-30 was $23.3 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2026-06-30 was $87.0 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-09-30 was $4.7 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2026-06-30 was $16.0 billion. [fact:net_income:FY]\n- Revenue grew 4% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 3% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- PG holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-09-30 was $23.3 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2026-07-01..2026-09-30 (0000080424-26-000256)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2026-06-30 was $87.0 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2025-07-01..2026-06-30 (0000080424-26-000103)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-09-30 was $4.7 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-07-01..2026-09-30 (0000080424-26-000256)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2026-06-30 was $16.0 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-07-01..2026-06-30 (0000080424-26-000103)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 4% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 3.98%: 23,276,000,000 (end 2026-09-30) vs 22,386,000,000 (end 2025-09-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 3% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 3.26%: 87,032,000,000 (end 2026-06-30) vs 84,284,000,000 (end 2025-06-30)"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- PG holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 7,
+      "verified": 5,
+      "contradicted": 1,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 7,
+      "verified": 6,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 7,
+      "verified": 6,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

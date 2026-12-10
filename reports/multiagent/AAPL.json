@@ -1,0 +1,79 @@
+{
+  "ticker": "AAPL",
+  "llm_backend": "fake",
+  "draft": "# AAPL Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-06-27 was $109.4 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2026-09-26 was $478.8 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-06-27 was $29.8 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2026-09-26 was $132.2 billion. [fact:net_income:FY]\n- Revenue grew 16% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue declined 2% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 15% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- AAPL holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-06-27 was $109.4 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2026-03-29..2026-06-27 (0000320193-26-000020)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2026-09-26 was $478.8 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL RevenueFromContractWithCustomerExcludingAssessedTax 2025-09-28..2026-09-26 (0000320193-26-000026)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-06-27 was $29.8 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-03-29..2026-06-27 (0000320193-26-000020)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2026-09-26 was $132.2 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-09-28..2026-09-26 (0000320193-26-000026)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 16% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 16.36%: 109,417,000,000 (end 2026-06-27) vs 94,036,000,000 (end 2025-06-28)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue declined 2% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth -1.59%: 109,417,000,000 (end 2026-06-27) vs 111,184,000,000 (end 2026-03-28)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 15% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 15.06%: 478,834,000,000 (end 2026-09-26) vs 416,161,000,000 (end 2025-09-27)"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- AAPL holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 8,
+      "verified": 5,
+      "contradicted": 2,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

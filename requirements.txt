@@ -1,0 +1,13 @@
+anthropic
+langgraph
+requests
+beautifulsoup4
+lxml
+pyyaml
+python-dotenv
+chromadb
+streamlit
+pandas
+matplotlib
+python-docx
+pytest

@@ -1,0 +1,79 @@
+{
+  "ticker": "JPM",
+  "llm_backend": "fake",
+  "draft": "# JPM Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-09-30 was $50.2 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2025-12-31 was $182.4 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-09-30 was $15.3 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2025-12-31 was $57.0 billion. [fact:net_income:FY]\n- Revenue grew 8% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue declined 13% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 3% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- JPM holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-09-30 was $50.2 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL RevenuesNetOfInterestExpense 2026-07-01..2026-09-30 (0001628280-26-069523)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2025-12-31 was $182.4 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2025-01-01..2025-12-31 (0001628280-26-008131)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-09-30 was $15.3 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-07-01..2026-09-30 (0001628280-26-069523)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2025-12-31 was $57.0 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-01-01..2025-12-31 (0001628280-26-008131)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 8% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 8.07%: 50,172,000,000 (end 2026-09-30) vs 46,427,000,000 (end 2025-09-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue declined 13% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth -12.51%: 50,172,000,000 (end 2026-09-30) vs 57,347,000,000 (end 2026-06-30)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 3% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 2.75%: 182,447,000,000 (end 2025-12-31) vs 177,556,000,000 (end 2024-12-31)"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- JPM holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 8,
+      "verified": 5,
+      "contradicted": 2,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 8,
+      "verified": 7,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}

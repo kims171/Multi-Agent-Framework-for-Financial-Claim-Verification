@@ -1,0 +1,85 @@
+{
+  "ticker": "NVDA",
+  "llm_backend": "fake",
+  "draft": "# NVDA Equity Research Report (DUMMY LLM DRAFT)\n\n## Financial Highlights\n- Revenue for the quarter ended 2026-10-25 was $115.8 billion. [fact:revenue:Q]\n- Revenue for the fiscal year ended 2026-01-25 was $215.9 billion. [fact:revenue:FY]\n- Net Income for the quarter ended 2026-10-25 was $65.3 billion. [fact:net_income:Q]\n- Net Income for the fiscal year ended 2026-01-25 was $120.1 billion. [fact:net_income:FY]\n- Revenue grew 103% year over year (latest quarter). [growth:revenue:Q:yoy]\n- Revenue grew 20% sequentially (latest quarter). [growth:revenue:Q:qoq]\n- Revenue grew 65% year over year (fiscal year). [growth:revenue:FY:yoy]\n\n## Qualitative Outlook\n- Management commentary: \"Revenue was $115.8 billion, up 103% from a year ago and up 20% sequentially.\" [quote]\n- NVDA holds roughly 80% of its addressable market. [no source]",
+  "results": [
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the quarter ended 2026-10-25 was $115.8 billion. [fact:revenue:Q]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2026-07-27..2026-10-25 (0001045810-26-000101)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Revenue for the fiscal year ended 2026-01-25 was $215.9 billion. [fact:revenue:FY]",
+      "verdict": "verified",
+      "detail": "XBRL Revenues 2025-01-27..2026-01-25 (0001045810-26-000021)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the quarter ended 2026-10-25 was $65.3 billion. [fact:net_income:Q]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2026-07-27..2026-10-25 (0001045810-26-000101)"
+    },
+    {
+      "type": "numeric",
+      "claim": "- Net Income for the fiscal year ended 2026-01-25 was $120.1 billion. [fact:net_income:FY]",
+      "verdict": "verified",
+      "detail": "XBRL NetIncomeLoss 2025-01-27..2026-01-25 (0001045810-26-000021)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 103% year over year (latest quarter). [growth:revenue:Q:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 103.21%: 115,844,000,000 (end 2026-10-25) vs 57,006,000,000 (end 2025-10-26)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 20% sequentially (latest quarter). [growth:revenue:Q:qoq]",
+      "verdict": "verified",
+      "detail": "qoq growth 20.39%: 115,844,000,000 (end 2026-10-25) vs 96,221,000,000 (end 2026-07-26)"
+    },
+    {
+      "type": "growth",
+      "claim": "- Revenue grew 65% year over year (fiscal year). [growth:revenue:FY:yoy]",
+      "verdict": "verified",
+      "detail": "yoy growth 65.47%: 215,938,000,000 (end 2026-01-25) vs 130,497,000,000 (end 2025-01-26)"
+    },
+    {
+      "type": "quote",
+      "claim": "- Management commentary: \"Revenue was $115.8 billion, up 103% from a year ago and up 20% sequentially.\" [quote]",
+      "verdict": "verified",
+      "detail": "exact match in NVDA_10-Q_2026-12-09_0001045810-26-000101.txt"
+    },
+    {
+      "type": "freeform_percent",
+      "claim": "- NVDA holds roughly 80% of its addressable market. [no source]",
+      "verdict": "unverifiable",
+      "detail": "no growth in a named metric, so the percentage cannot be tied to a source"
+    }
+  ],
+  "history": [
+    {
+      "draft_round": 0,
+      "claims": 9,
+      "verified": 5,
+      "contradicted": 3,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 1,
+      "claims": 9,
+      "verified": 8,
+      "contradicted": 0,
+      "unverifiable": 1
+    },
+    {
+      "draft_round": 2,
+      "claims": 9,
+      "verified": 8,
+      "contradicted": 0,
+      "unverifiable": 1
+    }
+  ],
+  "revisions": 2
+}
